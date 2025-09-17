@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# OSX
+.DS_Store
+
+# Android/IntelliJ
+build/
+android/build/
+android/app/build/
+.idea/
+.gradle/
+android/.gradle/
+android/local.properties
+local.properties
+*.iml
+*.hprof
+.cxx/
+
+# Bundle artifacts
+*.jsbundle
+*.bundle
+android/app/src/main/assets/index.android.bundle
+
+# APK files
+*.apk
+
+# Temporary scripts (optional - you can keep these if you want to commit them)
+build-apk
+
+# React Native
+.expo/
+.expo-shared/
+
+# Metro
+.metro-health-check*
